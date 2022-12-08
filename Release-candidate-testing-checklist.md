@@ -15,4 +15,4 @@ Functionality Tests for RCs
 - [ ] "Open mod folder", "Open diva install folder" buttons
 - [ ] Mod load order (ensure it persists)
 - [ ] Toggle mods
-- Delete mods
+- [ ] Delete mods
